@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+
+<div class="hero">
+<nav class="navbar">
+
+  <div class="logo">KYOTO<span> GUIDE</span></div>
+
+  <div class="gtranslate_wrapper"></div>
+
+</nav>
+
+  <div class="hero-content">
+    <p class="eyebrow" id="eyebrow">WELCOME TO JAPAN</p>
+    <h1 id="heroTitle">Discover<br>the Beauty of Kyoto.</h1>
+    <p id="heroText">Experience the history, culture and beauty of ancient Kyoto.</p>
+    <a href="#explore" class="main-button" id="exploreButton">EXPLORE KYOTO →</a>
+  </div>
+  </div>
+<main>
+  <section class="intro">
+    <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
+    <h2 id="sectionTitle">Explore Kyoto</h2>
+    <p id="sectionText">Find your favorite places in Kyoto.</p>
+
+    <input
+      type="search"
+      id="search"
+      placeholder="Search destinations..."
+      oninput="searchPlaces()"
+    >
+    
+<!-- Category Search -->
+<div class="category-search">
+  <button id="categoryToggle" class="category-toggle">
+    ☰ Search by Category
+  </button>
+
+  <div id="categoryMenu" class="category-menu">
+    <button class="category-button active" data-category="all">
+      All Places
+    </button>
+    <button class="category-button" data-category="Shrine">
+      ⛩ Shrines
+    </button>
+    <button class="category-button" data-category="Temple">
+      🏯 Temples
+    </button>
+    <button class="category-button" data-category="Nature">
+      🌿 Nature & Scenery
+    </button>
+    <button class="category-button" data-category="Observation Deck">
+      🗼　Observation Deck
+    </button>
+    <button class="category-button" data-category="Historic Site">
+      🏯　Historic Site
+    </button>
+    <button class="category-button" data-category="Historic District">
+      🏘️　Historic District
+    </button>
+    <button class="category-button" data-category="Shopping">
+      🛍️　Shopping
+    </button>
+    <button class="category-button" data-category="Museum">
+      🖼️　Museum
+    </button>
+    <button class="category-button" data-category="Aquarium">
+      🐠　Aquarium
+    </button>
+    <button class="category-button" data-category="Garden">
+      🪴　Garden
+    </button>
+    <button class="category-button" data-category="Park">
+      🌳　Park
+  </div>
+</div>
+
+  </section>
+<section class="map-section">
+  <p class="eyebrow">EXPLORE ON MAP</p>
+  <h2>Kyoto Tourist Map</h2>
+  <p>Discover famous places in Kyoto.</p>
+
+  <div id="kyotoMap"></div>
+</section>
+  <section class="places" id="explore">
+  </section>
+</main>
+
+<footer>
+  <div class="logo">KYOTO GUIDE</div>
+  <p>Discover the timeless beauty of Kyoto.</p>
+  <small>© 2026 KYOTO GUIDE</small>
+</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="./script.js"></script>
+    <script>
+window.gtranslateSettings = {
+  "default_language": "en",
+  "languages": ["en", "zh-CN", "hi", "es", "ar", "fr", "bn", "pt", "id", "ur", "ru", "de", "ja", "mr", "vi", "te", "sw", "ha", "tr", "pa", "tl", "ta", "fa", "ko", "am", "th", "ms", "it", "nl", "gu"],
+  "native_language_names": true,
+  "wrapper_selector": ".gtranslate_wrapper"
+};
+</script>
+
+<script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
+  </body>
+</html>
